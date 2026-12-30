@@ -1,0 +1,42 @@
+# Xime model index (TinyASR distribution)
+index_version: 1
+updated_at: '2026-12-30'
+models:
+- id: tinyasr-zh
+    name: TinyASR Chinese (Offline)
+    author: TelegramMessenger
+    description: TinyASR INT4 Chinese offline speech recognition (Rust backend, Silero VAD)
+    category: asr
+    size: 40 MB
+    type: remote
+    tags:
+    - voice
+      - ASR
+      - TinyASR
+      - Chinese
+      homepage: https://github.com/dkaraush/tinyasr
+                appVersion: '>=3.8.0'
+                  platforms:
+                    - android
+                      currentVersion: v1.0
+                versions:
+                  - version: v1.0
+                        date: '2026-12-30'
+                            changelog: Initial release: zh.tzf (INT4) + Silero VAD, tar.bz2 archive
+                                           storageDir: ''
+                                               size: 40 MB
+                                                   sha256: 691fb78534ddb7cca172db48d1b854cf1f2217987014edbb4812a93ad7b2cd8f
+                        archive:
+                              url: https://github.com/yumu890334/xime-tinyasr-models/releases/download/v1.0/tinyasr-zh.tar.bz2
+                                  files:
+                                  - name: zh.tzf
+                                          url: https://github.com/yumu890334/xime-tinyasr-models/releases/download/v1.0/zh.tzf
+                                          sha256: 77e634e6b16298862169df056b9f279dc9d4fd13f982eccc4f690c86a35e1bdd
+                                          size: 47.6MB
+                                          sizeBytes: 49852403
+                                        - name: silero_vad.onnx
+                                          url: https://github.com/yumu890334/xime-tinyasr-models/releases/download/v1.0/silero_vad.onnx
+                                          sha256: f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31
+                                          size: 2.1MB
+                                          sizeBytes: 2204103
+                                    
