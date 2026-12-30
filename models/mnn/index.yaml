@@ -22,7 +22,7 @@ models:
   versions:
   - version: v1.0
     date: '2026-12-30'
-    changelog: 'Initial release: zh.tzf (INT4) + Silero VAD, tar.bz2 archive'
+    changelog: Initial release zh.tzf INT4 + Silero VAD tar.bz2 archive
     storageDir: ''
     size: 40 MB
     sha256: 691fb78534ddb7cca172db48d1b854cf1f2217987014edbb4812a93ad7b2cd8f
