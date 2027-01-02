@@ -5,7 +5,7 @@ models:
 - id: tinyasr-zh
   name: TinyASR Chinese (Offline)
   author: TelegramMessenger
-  description: TinyASR INT4 Chinese offline speech recognition (Rust backend, Silero VAD)
+  description: TinyASR INT4 中文离线语音识别（Rust 后端，Silero VAD）
   category: asr
   size: 40 MB
   type: remote
